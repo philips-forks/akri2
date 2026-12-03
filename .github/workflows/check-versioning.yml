@@ -21,7 +21,7 @@ on:
       - tests/**
   pull_request:
     types: [assigned, opened, synchronize, reopened, labeled, unlabeled]
-    branches: [ main ]
+    branches: [ main, local-ci ]
     paths-ignore:
       - '.gitignore'
       - 'LICENSE'

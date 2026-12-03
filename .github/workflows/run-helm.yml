@@ -8,7 +8,7 @@ on:
     - deployment/**
     - version.txt
   pull_request:
-    branches: [ main ]
+    branches: [ main, local-ci ]
     paths:
     - .github/workflows/run-helm.yml
     - deployment/**

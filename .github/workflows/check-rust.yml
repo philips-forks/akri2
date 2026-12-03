@@ -9,7 +9,7 @@ on:
     - '**/Cargo.toml'
     - '**/Cargo.lock'
   pull_request:
-    branches: [ main ]
+    branches: [ main, local-ci ]
     paths:
     - .github/workflows/check-rust.yml
     - '**.rs'
